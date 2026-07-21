@@ -1,0 +1,47 @@
+{
+  "project_name": "نظام إدارة الكليات",
+  "project_type": "school_management",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "طلاب (Students)",
+    "محاضرات (Lessons)",
+    "امتحانات (Exams)",
+    "درجات (Grades)"
+  ],
+  "pages": [
+    "الصفحة الرئيسية (Index)",
+    "تسجيل الدخول (Login)",
+    "تسجيل الخروج (Logout)",
+    "قائمة الطلاب (List Students)",
+    "قائمة المحاضرات (List Lessons)",
+    "قائمة الامتحانات (List Exams)",
+    "قائمة الدرجات (List Grades)",
+    "إدارة الطلاب (Manage Students)",
+    "إدارة المحاضرات (Manage Lessons)",
+    "إدارة الامتحانات (Manage Exams)",
+    "إدارة الدرجات (Manage Grades)"
+  ],
+  "permissions": {
+    "guest": [
+      "الصفحة الرئيسية (Index)",
+      "تسجيل الدخول (Login)"
+    ],
+    "user": [
+      "الصفحة الرئيسية (Index)",
+      "قائمة الطلاب (List Students)",
+      "قائمة المحاضرات (List Lessons)",
+      "قائمة الدرجات (List Grades)"
+    ],
+    "admin": [
+      "الصفحة الرئيسية (Index)",
+      "قائمة الطلاب (List Students)",
+      "قائمة المحاضرات (List Lessons)",
+      "قائمة الامتحانات (List Exams)",
+      "قائمة الدرجات (List Grades)",
+      "إدارة الطلاب (Manage Students)",
+      "إدارة المحاضرات (Manage Lessons)",
+      "إدارة الامتحانات (Manage Exams)",
+      "إدارة الدرجات (Manage Grades)"
+    ]
+  }
+}
